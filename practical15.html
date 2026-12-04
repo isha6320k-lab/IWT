@@ -1,0 +1,185 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Experiment 15 - Responsive News Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+      }
+      header {
+        background-color: darkblue;
+        color: white;
+        text-align: center;
+        padding: 2vh 2vw;
+        font-size: 2vw;
+      }
+      nav {
+        background-color: #333;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        padding: 15px 25px;
+        font-size: 1rem;
+      }
+      nav a:hover {
+        background-color: darkred;
+      }
+      .container {
+        width: 90%;
+        margin: 3vh auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      .news {
+        background-color: white;
+        padding: 20px;
+        width: calc(50% - 10px);
+        border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      }
+      .news img {
+        width: 100%;
+        height: 25vh;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+      .news h2 {
+        color: darkblue;
+        font-size: 1.5rem;
+      }
+      .news p {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #444;
+      }
+      button {
+        background-color: darkblue;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+      }
+      footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 2vh;
+        margin-top: 30px;
+      }
+      @media (max-width: 768px) {
+        header {
+          font-size: 4vw;
+        }
+        .news {
+          width: 100%;
+        }
+        .news img {
+          height: 30vh;
+        }
+      }
+      @media (max-width: 480px) {
+        header {
+          font-size: 5vw;
+        }
+        nav {
+          flex-direction: column;
+          text-align: center;
+        }
+        nav a {
+          padding: 12px;
+        }
+        .container {
+          width: 95%;
+        }
+        .news {
+          width: 100%;
+          padding: 15px;
+        }
+        .news h2 {
+          font-size: 1.2rem;
+        }
+        .news p {
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Daily News Portal</h1>
+      <p>Your Source of Latest News</p>
+    </header>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">National</a>
+      <a href="#">International</a>
+      <a href="#">Sports</a>
+      <a href="#">Technology</a>
+    </nav>
+    <div class="container">
+      <div class="news">
+        <img
+          src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600"
+          alt="News"
+        />
+        <h2>Latest National News</h2>
+        <p>
+          Stay updated with the latest news and important events happening
+          across the country.
+        </p>
+        <button>Read More</button>
+      </div>
+      <div class="news">
+        <img
+          src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=600"
+          alt="World News"
+        />
+        <h2>International News</h2>
+        <p>
+          Get the latest updates about international events and important global
+          developments.
+        </p>
+        <button>Read More</button>
+      </div>
+      <div class="news">
+        <img
+          src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600"
+          alt="Sports"
+        />
+        <h2>Sports News</h2>
+        <p>
+          Read the latest updates about cricket, football and other sports
+          around the world.
+        </p>
+        <button>Read More</button>
+      </div>
+      <div class="news">
+        <img
+          src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"
+          alt="Technology"
+        />
+        <h2>Technology News</h2>
+        <p>
+          Explore the latest technology trends, innovations and digital
+          developments.
+        </p>
+        <button>Read More</button>
+      </div>
+    </div>
+    <footer>
+      <p>Daily News Portal | All Rights Reserved</p>
+    </footer>
+  </body>
+</html>

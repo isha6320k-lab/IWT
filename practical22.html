@@ -1,0 +1,131 @@
+<!doctype html>
+<html>
+  <head>
+    <title>My Website - GitHub Pages</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f0f4f8;
+      }
+      header {
+        background-color: darkblue;
+        color: white;
+        text-align: center;
+        padding: 30px;
+      }
+      nav {
+        background-color: #333;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        padding: 15px 25px;
+      }
+      nav a:hover {
+        background-color: darkred;
+      }
+
+      .container {
+        width: 90%;
+        margin: 30px auto;
+      }
+      .section {
+        background-color: white;
+        padding: 25px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+      }
+      h2 {
+        color: darkblue;
+      }
+      p {
+        color: #444;
+        line-height: 1.6;
+      }
+      button {
+        background-color: darkblue;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: green;
+      }
+      footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+      @media (max-width: 600px) {
+        nav {
+          flex-direction: column;
+          text-align: center;
+        }
+        .container {
+          width: 95%;
+        }
+        header h1 {
+          font-size: 25px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>My Static Website</h1>
+      <p>Successfully Deployed Using GitHub Pages</p>
+    </header>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="container">
+      <section class="section" id="home">
+        <h2>Welcome to My Website</h2>
+        <p>
+          This is a responsive static website created using HTML5 and CSS3 and
+          deployed using GitHub Pages.
+        </p>
+        <button>Explore More</button>
+      </section>
+      <section class="section" id="about">
+        <h2>About Us</h2>
+        <p>
+          This website demonstrates how to create and deploy a static website
+          using a GitHub repository and GitHub Pages hosting service.
+        </p>
+      </section>
+      <section class="section" id="services">
+        <h2>Our Services</h2>
+        <ul>
+          <li>Web Development</li>
+          <li>Responsive Web Design</li>
+          <li>HTML and CSS Projects</li>
+          <li>Static Website Hosting</li>
+        </ul>
+      </section>
+      <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: example@gmail.com</p>
+        <p>Phone: 9876543210</p>
+      </section>
+    </div>
+    <footer>
+      <p style="color: white">My Static Website | Deployed on GitHub Pages</p>
+    </footer>
+  </body>
+</html>

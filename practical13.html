@@ -1,0 +1,104 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Experiment 13 - Product Card Layout</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f4f8;
+        margin: 0;
+        padding: 20px;
+      }
+      h1 {
+        text-align: center;
+        color: darkblue;
+      }
+      .container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      .card {
+        background-color: white;
+        width: 280px;
+        height: 380px;
+        border: 2px solid #ccc;
+        border-radius: 10px;
+        padding: 20px;
+        margin: 10px;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      }
+      .card img {
+        width: 150px;
+        height: 130px;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+      .card h2 {
+        color: darkblue;
+      }
+      .card p {
+        color: #555;
+        font-size: 15px;
+        line-height: 1.5;
+      }
+      .price {
+        color: green;
+        font-size: 22px;
+        font-weight: bold;
+      }
+      button {
+        background-color: teal;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: darkblue;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Our Products</h1>
+    <div class="container">
+      <div class="card">
+        <img
+          src="https://images.unsplash.com/photo-1505740420928-5e560c06d30a?w=400"
+          alt="Headphones"
+        />
+        <h2>Headphones</h2>
+        <p>High quality headphones with clear sound and comfortable design.</p>
+        <p class="price">Rs. 1500</p>
+        <button>Buy Now</button>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+          alt="Watch"
+        />
+        <h2>Smart Watch</h2>
+        <p>Stylish smartwatch with modern features and fitness tracking.</p>
+        <p class="price">Rs. 2500</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="card">
+        <img
+          src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+          alt="Shoes"
+        />
+        <h2>Sports Shoes</h2>
+        <p>Comfortable sports shoes suitable for daily use and running.</p>
+        <p class="price">Rs. 2000</p>
+        <button>Buy Now</button>
+      </div>
+    </div>
+  </body>
+</html>

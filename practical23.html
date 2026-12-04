@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Experiment 23 - Website Maintenance</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f0f4f8;
+        color: #333;
+      }
+      header {
+        background-color: darkblue;
+        color: white;
+        text-align: center;
+        padding: 30px;
+      }
+      nav {
+        background-color: #333;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        padding: 15px 25px;
+      }
+
+      nav a:hover {
+        background-color: darkred;
+      }
+      .container {
+        width: 90%;
+        margin: 30px auto;
+      }
+      .section {
+        background-color: white;
+        padding: 25px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+      }
+      h2 {
+        color: darkblue;
+      }
+      p {
+        line-height: 1.6;
+      }
+      ul {
+        line-height: 2;
+      }
+      a {
+        color: blue;
+      }
+      a:focus,
+      button:focus {
+        outline: 3px solid orange;
+        outline-offset: 3px;
+      }
+      button {
+        background-color: darkblue;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: green;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+      footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+      @media (max-width: 768px) {
+        .container {
+          width: 95%;
+        }
+        .section {
+          padding: 20px;
+        }
+      }
+      @media (max-width: 480px) {
+        nav {
+          flex-direction: column;
+          text-align: center;
+        }
+        nav a {
+          padding: 12px;
+        }
+        header h1 {
+          font-size: 24px;
+        }
+        .container {
+          width: 95%;
+        }
+        .section {
+          padding: 15px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Website Maintenance Portal</h1>
+      <p>Updated and Responsive College Website</p>
+    </header>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#updates">Updates</a>
+
+      <a href="#maintenance">Maintenance</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="container">
+      <section class="section" id="home">
+        <h2>Welcome to Our Website</h2>
+        <p>
+          Welcome to our college website. We regularly update our webpage
+          content and maintain the website to provide a better user experience.
+        </p>
+        <a href="#updates">View Latest Updates</a>
+      </section>
+      <section class="section" id="about">
+        <h2>About Us</h2>
+        <p>
+          Our college provides quality education, modern facilities and
+          excellent learning opportunities for students.
+        </p>
+      </section>
+      <section class="section" id="updates">
+        <h2>Latest Website Updates</h2>
+        <ul>
+          <li>Updated college information.</li>
+          <li>Corrected broken navigation links.</li>
+          <li>Improved webpage design and layout.</li>
+          <li>Optimized images for faster loading.</li>
+          <li>Improved mobile responsiveness.</li>
+        </ul>
+      </section>
+      <section class="section" id="maintenance">
+        <h2>Website Maintenance</h2>
+        <p>
+          Website maintenance includes checking broken links, validating HTML
+          and CSS, improving accessibility and testing responsive behavior.
+        </p>
+        <ul>
+          <li>HTML validation using W3C Validator.</li>
+          <li>CSS validation using W3C CSS Validator.</li>
+          <li>Checking all navigation links.</li>
+          <li>Testing website on mobile, tablet and desktop.</li>
+          <li>Using alternative text for images.</li>
+          <li>Checking keyboard accessibility.</li>
+        </ul>
+        <button type="button">Website Updated</button>
+      </section>
+      <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: college@example.com</p>
+        <p>Phone: 9876543210</p>
+        <a href="mailto:college@example.com">Send Email</a>
+      </section>
+    </div>
+    <footer>
+      <p style="color: white">Experiment No. 23 - Website Maintenance</p>
+      <p style="color: white">All Rights Reserved</p>
+    </footer>
+  </body>
+</html>
